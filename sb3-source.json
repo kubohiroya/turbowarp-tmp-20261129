@@ -1,0 +1,11 @@
+{
+  "formatVersion": 1,
+  "project": "project.source.json",
+  "embeddedExtensions": "embedded-extensions.json",
+  "assetsDirectory": "assets",
+  "archiveEntries": [
+    "project.json",
+    "23158ec699c77955a14452ce737a566a.svg",
+    "3a46389599e36b7428df3a642fd78f7d.svg"
+  ]
+}

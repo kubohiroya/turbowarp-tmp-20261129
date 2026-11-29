@@ -1,0 +1,95 @@
+{
+  "targets": [
+    {
+      "variables": {},
+      "lists": {},
+      "broadcasts": {},
+      "comments": {},
+      "sounds": [],
+      "currentCostume": 0,
+      "volume": 100,
+      "isStage": true,
+      "name": "Stage",
+      "costumes": [
+        {
+          "name": "Backdrop",
+          "assetId": "23158ec699c77955a14452ce737a566a",
+          "dataFormat": "svg",
+          "md5ext": "23158ec699c77955a14452ce737a566a.svg",
+          "rotationCenterX": 240,
+          "rotationCenterY": 180,
+          "bitmapResolution": 1
+        }
+      ],
+      "blocks": {},
+      "tempo": 60,
+      "videoTransparency": 50,
+      "videoState": "on",
+      "textToSpeechLanguage": null
+    },
+    {
+      "variables": {},
+      "lists": {},
+      "broadcasts": {},
+      "comments": {},
+      "sounds": [],
+      "currentCostume": 0,
+      "volume": 100,
+      "isStage": false,
+      "name": "Git Test Square",
+      "costumes": [
+        {
+          "name": "Square",
+          "assetId": "3a46389599e36b7428df3a642fd78f7d",
+          "dataFormat": "svg",
+          "md5ext": "3a46389599e36b7428df3a642fd78f7d.svg",
+          "rotationCenterX": 24,
+          "rotationCenterY": 24,
+          "bitmapResolution": 1
+        }
+      ],
+      "blocks": {
+        "git936_flag": {
+          "opcode": "event_whenflagclicked",
+          "next": "git936_move",
+          "parent": null,
+          "inputs": {},
+          "fields": {},
+          "shadow": false,
+          "topLevel": true,
+          "x": 40,
+          "y": 40
+        },
+        "git936_move": {
+          "opcode": "motion_movesteps",
+          "next": null,
+          "parent": "git936_flag",
+          "inputs": {
+            "STEPS": [
+              1,
+              [
+                4,
+                "10"
+              ]
+            ]
+          },
+          "fields": {},
+          "shadow": false,
+          "topLevel": false
+        }
+      },
+      "x": 0,
+      "y": 0,
+      "size": 100,
+      "visible": true,
+      "direction": 90,
+      "draggable": false,
+      "rotationStyle": "all around"
+    }
+  ],
+  "monitors": [],
+  "extensions": [],
+  "meta": {
+    "semver": "3.0.0"
+  }
+}
